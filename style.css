@@ -1,0 +1,321 @@
+/* ====== Reset & Fonts ====== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* ====== Layout Container ====== */
+.wrapper {
+    display: flex;
+    max-width: 1300px;
+    width: 500%;
+    height: 100vh;
+}
+
+/* ====== Left Content ====== */
+.left-panel {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 40px 30px;
+    max-width: 1000px;
+    width: 100%;
+    color: white;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* ====== Logo & Title ====== */
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+/* ====== Form ====== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+    color: #f9fafb;
+}
+
+form input,
+form textarea {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255,255,255,0.85);
+    color: #333;
+    font-size: 0.95rem;
+}
+
+form textarea {
+    resize: none;
+    min-height: 80px;
+}
+
+form button {
+    background: linear-gradient(45deg, #ff9966, #ff5e62);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+form button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* ====== Table ====== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table thead {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: left;
+}
+
+table tr {
+    background: rgba(255, 255, 255, 0.08);
+    transition: 0.3s;
+}
+
+table tr:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.table-container {
+    max-height: 300px; /* Adjust scroll height */
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* Make table header fixed */
+.table-container table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.table-container thead th {
+    position: sticky;
+    top: 0;
+    background: #222; /* Header background */
+    color: white;
+    z-index: 2;
+    padding: 10px;
+}
+
+.table-container tbody td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Optional hover effect */
+.table-container tbody tr:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+
+
+/* ====== Action Buttons ====== */
+.action-btn {
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: #fff;
+    display: inline-block;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    letter-spacing: 0.3px;
+}
+
+.edit-btn {
+    background: linear-gradient(135deg, #00b09b, #96c93d);
+}
+.edit-btn:hover {
+    background: linear-gradient(135deg, #0cdcb7, #a8e063);
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.delete-btn {
+    background: linear-gradient(135deg, #ff4b5c, #ff6a88);
+}
+.delete-btn:hover {
+    background: linear-gradient(135deg, #ff6f7a, #ff8a9a);
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+/* ====== Right Image Panel ====== */
+.right-panel {
+    flex: 1;
+    background: url("../crud_app/static/img/todo-image.png") no-repeat center;
+    background-size: contain;
+    background-position: center;
+}
+
+
+.alert {
+    padding: 12px 20px;
+    margin: 15px auto;
+    border-radius: 6px;
+    width: 90%;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    animation: fadeOut 5s forwards;
+}
+
+.alert.success {
+    background: #d4edda;
+    color: #064113;
+    border: 1px solid #117227;
+}
+
+.alert.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+@keyframes fadeOut {
+    0% { opacity: 1; }
+    80% { opacity: 1; }
+    100% { opacity: 0; display: none; }
+}
+
+
+/* Add these new styles */
+.form-container {
+    margin-bottom: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.scrollable-container {
+    max-height: 50vh; /* Adjust this value as needed */
+    overflow-y: auto;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 10px;
+}
+
+/* Modify the existing table-container style */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Keep the sticky header */
+.table-container thead th {
+    position: sticky;
+    top: 0;
+    background: rgba(0, 0, 0, 0.7) !important;
+    backdrop-filter: blur(10px);
+    z-index: 2;
+}
+
+/* Optional: Add scrollbar styling */
+.scrollable-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.scrollable-container::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.scrollable-container::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
+
+.scrollable-container::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* ====== Animation ====== */
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== Mobile ====== */
+@media(max-width: 900px) {
+    .wrapper {
+        flex-direction: column;
+        height: auto;
+    }
+    .right-panel {
+        height: 300px;
+        background-size: cover;
+    }
+}
+
+
