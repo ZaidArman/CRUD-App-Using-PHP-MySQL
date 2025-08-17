@@ -2,7 +2,6 @@
 
 A beautiful and responsive Create, Read, Update, Delete (CRUD) application built with PHP and MySQL. Features a modern UI with gradient backgrounds, smooth animations, and a scrollable user table.
 
-![Application Screenshot](static/img/screenshot.png)
 
 ## Features
 
